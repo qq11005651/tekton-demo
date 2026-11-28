@@ -6,4 +6,4 @@ resources:
   - ingress.yaml
 images:
   - name: hub.podcc.com/test/nodejs-demo
-    newTag: 08e935b93b9839fe778e8d636c283edc97d457eb
+    newTag: f4d5e0cbaafba113dad29e592d1eecf27f01692b
